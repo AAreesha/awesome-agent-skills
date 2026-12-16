@@ -7,7 +7,7 @@ Reference aesthetic: [lobehub/lobe-chat](https://github.com/lobehub/lobe-chat) (
 - **No emojis** in headings, badges, blurbs, tables, or TOC.
 - Professional, warm, editorial tone. No mascot language; every sentence earns its place.
 - Self-host brand assets under `assets/`.
-- Living categorized catalog + weekly archive under `weeks/`.
+- Living categorized catalog + edition archive under `weeks/`, updated twice a month (1st and 15th).
 - Never invent skills or links. Every URL must resolve to the canonical source.
 
 ## Lobe-inspired patterns we keep
@@ -35,7 +35,7 @@ Reference aesthetic: [lobehub/lobe-chat](https://github.com/lobehub/lobe-chat) (
 
 ## Catalog shelves (stable)
 
-Keep these names and anchors stable week to week; they are linked from Pick your path, the TOC, and CONTRIBUTING.md.
+Keep these names and anchors stable from edition to edition; they are linked from Pick your path, the TOC, and CONTRIBUTING.md.
 
 | Shelf | Anchor |
 | --- | --- |
@@ -61,9 +61,9 @@ Labels: `official`, `multi`, `claude`, `cursor`, `browser`, `security`, `spec`, 
 - `style=for-the-badge&labelColor=black`. Cap the hero row at 6.
 - Message colours come from the Stobri palette, alternated for rhythm: raspberry `BB4E6F`, pink `E8A4B8`, deep rose `7C2547`, cream `FFF9F4`.
 - Plum `3D0B29` is reserved for the BACK TO TOP badge (too dark beside a black label for message text).
-- Regenerate counts each Monday.
+- Regenerate counts each edition (twice a month, 1st and 15th).
 
-## Weekly checklist
+## Edition checklist
 
 1. Bump `skills`, `edition`, `WEEK`, `DATE`, `FOCUS`, and `PICKS` badges
 2. Update the Catalog intro total and the shelf counts table

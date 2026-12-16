@@ -1,9 +1,12 @@
-# Weekly editions
+# Editions
 
-Hand-curated weekly roundups of agent skills. The living master list stays in the [root README](../README.md); these files keep fuller notes, sources to watch, and honorable mentions.
+Hand-curated roundups of agent skills, weekly through Edition 08 and twice a month (1st and 15th) from Edition 09. The living master list stays in the [root README](../README.md); these files keep fuller notes, sources to watch, and honorable mentions.
 
 | Edition | Date | Theme | Added | File |
 | --- | --- | --- | :-: | --- |
+| 10 | 2026-12-15 | Before it lands | 10 | [2026-12-15.md](2026-12-15.md) |
+| 09 | 2026-12-01 | Prove it | 10 | [2026-12-01.md](2026-12-01.md) |
+| 08 | 2026-11-23 | Reference first | 10 | [2026-11-23.md](2026-11-23.md) |
 | 07 | 2026-11-16 | Measured, not guessed | 8 | [2026-11-16.md](2026-11-16.md) |
 | 06 | 2026-11-09 | Teach and take apart | 9 | [2026-11-09.md](2026-11-09.md) |
 | 05 | 2026-11-02 | Show your work | 8 | [2026-11-02.md](2026-11-02.md) |

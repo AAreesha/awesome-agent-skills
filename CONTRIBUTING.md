@@ -9,7 +9,7 @@ Thanks for helping keep this list useful. This repo is a **curated** awesome-lis
    - **[Name](https://github.com/owner/repo)** - One precise sentence. `label` `label`
    ```
    Use labels from the [Reading an entry](README.md#reading-an-entry) table. Current shelves: Standards and discovery, Coding workflows, Browser and testing, Security and platforms, Writing and design, Catalogs.
-2. Optionally mention it in the latest (or next) file under [`weeks/`](weeks/) if it belongs in that week's roundup.
+2. Optionally mention it in the latest (or next) file under [`weeks/`](weeks/) if it belongs in that edition's roundup.
 3. In the PR description, include:
    - Why it belongs (what problem it solves for agents)
    - Confirmation the link works and points at a real skill pack / official docs
@@ -45,9 +45,9 @@ When in doubt, prefer linking an official org pack over a third-party mirror.
 - If you add an entry, bump the `skills` badge, the total in the Catalog intro, and the shelf count in the Catalog table
 - Do not rearrange the whole list unless there is a clear reason
 
-## Weekly editions
+## Editions
 
-The living master list lives in `README.md`. Deeper context (sources to watch, honorable mentions) goes in `weeks/YYYY-MM-DD.md`. See [`weeks/README.md`](weeks/README.md).
+New editions were weekly through Edition 08 and come out twice a month (1st and 15th) from Edition 09. The living master list lives in `README.md`. Deeper context (sources to watch, honorable mentions) goes in `weeks/YYYY-MM-DD.md`. See [`weeks/README.md`](weeks/README.md).
 
 ## License
 
